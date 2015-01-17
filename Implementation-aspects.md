@@ -3,18 +3,18 @@
 When starting a new conversation the messaging app has to let the user select one or more contacts to stat the conversation with first. After that it can create a com.palm.chatthread:1 object with all the details. This object has the following fields:
 
 * timestamp (integer)
-** chatthread creation time (unix timestamp)
+ * chatthread creation time (unix timestamp)
 * personId (integer)
-** Id of the person object (contact) this chat happens with
+ * Id of the person object (contact) this chat happens with
 * displayName (string)
-** String which will be used in thread list view (by default the name or number of the contact)
+ * String which will be used in thread list view (by default the name or number of the contact)
 * replyAddress (string)
 * normalizedAddress (string)
 * replyService (string)
 * summary (string)
-** Summary of the thread. Normally the last message text.
+ * Summary of the thread. Normally the last message text.
 * flags (object)
 * flags.visible (boolean)
-** wether the chatthread should be displayed in the thread list view or not.
+ * wether the chatthread should be displayed in the thread list view or not.
 
 If the user starts typing a message but then cancel the action before sending the message the chatthread should be deleted again. However it needs to be present before the first outgoing message object (which should be directly assigned to the chatthread on creation by the messaging app) is created.
