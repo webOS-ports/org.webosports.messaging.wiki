@@ -15,7 +15,7 @@ The message object com.palm.message:1 looks like this. Some parts are resemblanc
 * serviceName (string)
  * "sms" for sms, "mms" for mms, every IM should also have its own distinct serviceName it looks for new messages in the com.palm.message:1 db to send them
 * status (string)
- * some kind of transmission status, will be set to successful, when message was send
+ * transmission status, "pending" for new messages. Will be changed to "successful", when message was send
 * timestamp (integer)
  * timestamp this was handled by the network or so?
 * to (array)
