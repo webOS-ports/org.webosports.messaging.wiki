@@ -12,7 +12,7 @@ We need to implement a minimal set of features to get the messaging app and its 
 Additional features are
 
 * Emoticon support
-* Selecting different SMS service providers (for example we want to be able to select a channel like WhatsApp/TextSecure or SMS for sending a message depending on what is possible from the perspective of network connectivity). Eventually this can be archived by using the "serviceName" field in the com.palm.smsmmessage:1 object
+* Selecting different SMS service providers (for example we want to be able to select a channel like WhatsApp/TextSecure or SMS for sending a message depending on what is possible from the perspective of network connectivity). Eventually this can be archived by using the "serviceName" field in the com.palm.message:1 object
 * IM messaging
 * MMS message support (send and receive)
 
