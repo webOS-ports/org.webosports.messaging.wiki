@@ -5,6 +5,8 @@ We need to implement a minimal set of features to get the messaging app and its 
 * SMS management (send and receive)
 * Delete a chatthread or a single message from a messaging thread
 * Associate messages with contacts from our contact database
+** the chatthreader already assigns a personId field when a corresponding contact is available in our database. We just have to use that one
+** When creating new chatthreads we have to set the personId on our own.
 * App layout needs to be portable from small to large screens without additional changes
 
 Additional features are
