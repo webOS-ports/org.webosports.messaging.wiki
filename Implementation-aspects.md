@@ -18,3 +18,7 @@ When starting a new conversation the messaging app has to let the user select on
  * wether the chatthread should be displayed in the thread list view or not.
 
 If the user starts typing a message but then cancel the action before sending the message the chatthread should be deleted again. However it needs to be present before the first outgoing message object (which should be directly assigned to the chatthread on creation by the messaging app) is created.
+
+## Open questions
+
+* How is a chatthread with multiple recipients handled when it only as a single personId field?
