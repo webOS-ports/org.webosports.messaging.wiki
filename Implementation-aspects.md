@@ -1,11 +1,11 @@
 ## Starting a new conversation
 
-When starting a new conversation the messaging app has to let the user select one or more contacts to stat the conversation with first. After that it can create a com.palm.chatthread:1 object with all the details. This object has the following fields:
+When starting a new conversation the messaging app has to let the user select one or more persons to start the conversation with first. After that it can create a com.palm.chatthread:1 object with all the details. This object has the following fields:
 
 * timestamp (integer)
  * chatthread creation time (unix timestamp)
 * personId (integer)
- * Id of the person object (contact) this chat happens with
+ * Id of the person object (from com.palm.person:1, aggregated person from single contacts) this chat happens with
 * displayName (string)
  * String which will be used in thread list view (by default the name or number of the contact)
 * replyAddress (string)
