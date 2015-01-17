@@ -12,7 +12,7 @@ We need to implement a minimal set of features to get the messaging app and its 
 Additional features are
 
 * Emoticon support
-* Selecting different SMS service providers (for example we want to be able to select a channel like WhatsApp/TextSecure or SMS for sending a message depending on what is possible from the perspective of network connectivity). Eventually this can be archived by using the "serviceName" field in the com.palm.message:1 object
+* Selecting different service providers for sending, basically a person should have information of what IM / phone numbers are available. Legacy (on phones) had a dropbox on top of the compose / answer scene to select the right number or IM type (like Google Talk, AIM, Skype, back then). Something similar should be implemented.
 * IM messaging
 * MMS message support (send and receive)
 * Groupchat support (especially for services with native support for that like WhatsApp, TextSecure). Assigning incoming messages to groupchats possibly also is the responsibility of chatthreader (in conjunction with the messaging connector).
