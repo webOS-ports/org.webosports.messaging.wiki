@@ -19,3 +19,5 @@ It is possible to emulate an incoming message by creating a db8 message object w
 `luna-send -n 1 luna://com.palm.db/put '{"objects":[{_kind: "com.palm.smsmessage:1",
 "flags":{"read":false},"folder":"inbox","status":"successful","serviceName":"sms",
 "messageText":"Message Text","localTimestamp":0,"timestamp":0,"addr":{"from":"+461234567890"}}]}'`
+
+This will trigger the messaging service to put the new message into an existing chatthread or create a new one.
