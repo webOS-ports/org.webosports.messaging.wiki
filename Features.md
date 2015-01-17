@@ -1,5 +1,6 @@
 We need to implement a minimal set of features to get the messaging app and its service working for basic needs. These are
 
+* App needs to be a nowindow app to allow us to create notifications on incoming messages
 * Thread management
 * SMS management (send and receive)
 * Delete a chatthread or a single message from a messaging thread
