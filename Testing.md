@@ -2,11 +2,11 @@ This will document commands useful for testing the messaging stack
 
 ## Sending a SMS message
 
-`luna-send -n 1 -a org.webosports.app.messaging luna://com.palm.db/put '{"objects":[{"_kind": "com.palm.smsmessage:1", "flags": {"visible": true}, "folder":"outbox","status":"pending","to": { "addr": "+491234567890" }, "localTimestamp":0,"messageText":"Message Text","serviceName": "sms","timestamp": 0}]}'`
+`luna-send -n 1 -a org.webosports.app.messaging luna://com.palm.db/put '{"objects":[{"_kind": "com.palm.smsmessage:1", "flags": {"visible": true}, "folder":"outbox","status":"pending","to": [{ "addr": "+491234567890" }], "localTimestamp":0,"messageText":"Message Text","serviceName": "sms","timestamp": 0}]}'`
 
 This will create a new SMS message object which will be picked up shortly by the telephony service and send accross the mobile network to the recipient. If you want to inhibit sending the message but still let the telephony service mark it as successfully sent add the "inhibitNetworkSend" field to the object.
 
-`luna-send -n 1 -a org.webosports.app.messaging luna://com.palm.db/put '{"objects":[{"_kind": "com.palm.smsmessage:1", "flags": {"visible": true}, "folder":"outbox","status":"pending","to": { "addr": "+491234567890" }, "localTimestamp":0,"messageText":"Message Text","serviceName": "sms","timestamp": 0,"inhibitNetworkSend":true}]}'`
+`luna-send -n 1 -a org.webosports.app.messaging luna://com.palm.db/put '{"objects":[{"_kind": "com.palm.smsmessage:1", "flags": {"visible": true}, "folder":"outbox","status":"pending","to": [{ "addr": "+491234567890" }], "localTimestamp":0,"messageText":"Message Text","serviceName": "sms","timestamp": 0,"inhibitNetworkSend":true}]}'`
 
 ## Emulating an incoming message
 
