@@ -12,6 +12,6 @@ This will create a new SMS message object which will be picked up shortly by the
 
 It is possible to emulate an incoming message by creating a db8 message object with the following command
 
-`luna-send -n 1 -a org.webosports.app.messaging luna://com.palm.db/put '{"objects":[{"_kind": "com.palm.smsmessage:1","flags":{"read":false, "visible": true},"folder":"inbox","status":"successful","serviceName":"sms","messageText":"Message Text","localTimestamp":0,"timestamp":0,"to":{"addr":"+461234567890"}}]}'`
+`luna-send -n 1 -a org.webosports.app.messaging luna://com.palm.db/put '{"objects":[{"_kind": "com.palm.smsmessage:1","flags":{"read":false, "visible": true},"folder":"inbox","status":"successful","serviceName":"sms","messageText":"Message Text","localTimestamp":0,"timestamp":0,"from":{"addr":"+461234567890"}}]}'`
 
 This will trigger the messaging service to put the new message into an existing chatthread or create a new one.
